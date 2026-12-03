@@ -511,7 +511,14 @@
   "Copied inside this app. Use ⌘C to copy to other apps.": "已在本应用内复制。要复制到其他应用请按 ⌘C。",
   "Claude needs the Claude app. Open this app there, or start from a template.": "需要 Claude 应用。请在那里打开本应用，或者先从模板开始。",
   "The Mermaid text has no shapes that can be drawn.": "这段 Mermaid 里没有可以画的图形。",
-  "Hold Shift while drawing for squares and straight angles, Alt while dragging to copy, Ctrl while moving to turn off snapping. Click a blue dot next to a selected shape to add a connected copy, or drag from it to draw a connection line.": "画的时候按住 Shift 可以画正方形和规整角度，拖动时按住 Alt 可以复制，移动时按住 Ctrl 可以关闭吸附。点选中图形旁边的蓝色圆点会添加一个连着的副本，从圆点拖出去可以画一条连线。"
+  "Hold Shift while drawing for squares and straight angles, Alt while dragging to copy, Ctrl while moving to turn off snapping. Click a blue dot next to a selected shape to add a connected copy, or drag from it to draw a connection line.": "画的时候按住 Shift 可以画正方形和规整角度，拖动时按住 Alt 可以复制，移动时按住 Ctrl 可以关闭吸附。点选中图形旁边的蓝色圆点会添加一个连着的副本，从圆点拖出去可以画一条连线。",
+  "Attach files": "添加文件",
+  "Attached files": "已添加的文件",
+  "Remove": "移除",
+  "Drop files for Claude to read": "松开，把文件交给 Claude 读",
+  "Summarize the attached files.": "总结一下附件里的文件。",
+  "None of the attached files can be read. Remove them or attach other files.": "附加的文件都读不了。请移除后换别的文件。",
+  "None of the attached files could be read, so nothing was sent.": "附加的文件都没能读取，所以没有发送。"
  },
  "patterns": [
   [

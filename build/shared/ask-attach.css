@@ -1,0 +1,37 @@
+/* AskAttach v1 styles. Colors come from --aa-* variables that the app's adapter maps to its own tokens on the panel. */
+.aa-btn{flex:none;width:28px;height:28px;border:0;border-radius:7px;background:transparent;color:var(--aa-muted,#6e6e73);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.aa-btn:hover{background:var(--aa-hover,rgba(127,127,127,.14));color:var(--aa-fg,inherit)}
+.aa-btn:focus-visible{outline:2px solid var(--ask-clay-solid,#D97757);outline-offset:1px}
+.aa-btn svg{width:17px;height:17px}
+.aa-chips{display:flex;flex-wrap:wrap;gap:6px;max-height:132px;overflow:auto;min-width:0;padding:1px}
+.aa-chips[hidden]{display:none!important}
+.aa-chip{position:relative;display:flex;align-items:center;gap:7px;min-width:0;max-width:100%;flex:0 1 228px;height:40px;padding:0 4px 0 6px;border:1px solid var(--aa-line,rgba(127,127,127,.3));border-radius:9px;background:var(--aa-chip,rgba(127,127,127,.08));--aa-chip-solid:var(--aa-bg,#fff);color:var(--aa-fg,inherit);box-sizing:border-box;overflow:hidden}
+.aa-chip.is-err,.aa-chip.is-warn{flex-basis:100%;height:auto;min-height:40px;padding-top:5px;padding-bottom:5px}
+.aa-chip.is-err{border-color:color-mix(in srgb,var(--aa-err,#d4372c) 55%,transparent);background:color-mix(in srgb,var(--aa-err,#d4372c) 9%,transparent)}
+.aa-chip.is-warn{border-color:color-mix(in srgb,#c88a00 55%,transparent);background:color-mix(in srgb,#c88a00 9%,transparent)}
+.aa-ic{position:relative;flex:none;width:22px;height:24px;display:inline-flex;align-items:center;justify-content:center;color:var(--ask-clay-fg,var(--aa-accent,#C2603F))}.aa-ic svg{width:20px;height:20px}.aa-tag{display:none}
+.aa-thumb{flex:none;width:28px;height:28px;border-radius:5px;object-fit:cover;background:#fff}
+.aa-tx{display:flex;flex-direction:column;min-width:0;flex:1;line-height:1.25}
+.aa-nm{font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.aa-st{font-size:11px;color:var(--aa-muted,#6e6e73);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.aa-chip.is-err .aa-st{color:var(--aa-err,#d4372c);white-space:normal}
+.aa-chip.is-warn .aa-st{white-space:normal}
+.aa-chip.is-cut .aa-st{color:var(--aa-fg,inherit)}
+.aa-x{flex:none;width:22px;height:22px;border:0;border-radius:6px;background:transparent;color:var(--aa-muted,#6e6e73);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;align-self:center}
+.aa-x:hover{background:var(--aa-hover,rgba(127,127,127,.16));color:var(--aa-fg,inherit)}
+.aa-x:focus-visible{outline:2px solid var(--ask-clay-solid,#D97757);outline-offset:0}
+.aa-x svg{width:13px;height:13px}
+.aa-bar{position:absolute;left:0;bottom:0;height:2px;width:var(--p,0%);background:var(--ask-clay-solid,#D97757);transition:width .15s}
+.aa-note{flex-basis:100%;font-size:11px;color:var(--aa-muted,#6e6e73);padding:0 2px}
+.aa-host{position:relative}
+.aa-drop{position:absolute;inset:6px;z-index:60;pointer-events:none;border:2px dashed var(--ask-clay-solid,#D97757);border-radius:12px;background:linear-gradient(var(--ask-clay-wash,rgba(217,119,87,.10)),var(--ask-clay-wash,rgba(217,119,87,.10))),var(--aa-bg,#fff);display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}
+.aa-drop-in{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;color:var(--ask-clay-fg,#C2603F);max-width:280px}
+.aa-drop-in svg{width:34px;height:34px}
+.aa-drop-in b{font-size:15px;font-weight:650;color:var(--aa-fg,inherit)}
+.aa-drop-in span{font-size:12px;color:var(--aa-muted,#6e6e73);line-height:1.4}
+.aa-msgchips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.aa-msgchips:first-child{margin-top:0;margin-bottom:6px}
+.aa-mchip{display:inline-flex;align-items:center;gap:4px;max-width:100%;min-width:0;height:24px;padding:0 8px 0 4px;border-radius:6px;border:1px solid var(--aa-line,rgba(127,127,127,.3));background:var(--aa-bg,#fff);color:var(--aa-fg,inherit);font-size:11px;line-height:22px;white-space:nowrap;box-sizing:border-box}
+.aa-mchip .aa-ic{width:16px;height:18px}.aa-mchip .aa-ic svg{width:15px;height:15px}.aa-mchip .aa-tag{display:none}
+.aa-mchip .aa-nm{font-weight:500;font-size:11px}
+@media (prefers-reduced-motion:reduce){.aa-bar{transition:none}}
